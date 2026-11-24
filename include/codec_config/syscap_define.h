@@ -420,6 +420,7 @@ typedef enum SystemCapabilityNum {
     SENSORS_SENSOR_SLIM,
     DISTRIBUTEDDATAMANAGER_DATAFABRIC_ADDRESS,
     GRAPHIC2D_NATIVEDRAWING_SLIM,
+    DISTRIBUTEDDATAMANAGER_MODELMANAGER,
     // Add before here
     SYSCAP_BASIC_END = 500,
 } SyscapNum;
@@ -823,7 +824,8 @@ const static SyscapWithNum g_arraySyscap[] = {
     {"SystemCapability.Customization.AssessmentConfiguration", CUSTOMIZATION_ASSESSMENTCONFIGURATION},
     {"SystemCapability.Sensors.Sensor.Slim", SENSORS_SENSOR_SLIM},
     {"SystemCapability.DistributedDataManager.DataFabric.Address", DISTRIBUTEDDATAMANAGER_DATAFABRIC_ADDRESS},
-    {"SystemCapability.Graphic.Graphic2D.NativeDrawing.Slim", GRAPHIC2D_NATIVEDRAWING_SLIM}
+    {"SystemCapability.Graphic.Graphic2D.NativeDrawing.Slim", GRAPHIC2D_NATIVEDRAWING_SLIM},
+    {"SystemCapability.DistributedDataManager.ModelManager", DISTRIBUTEDDATAMANAGER_MODELMANAGER}
 };
 
 #ifdef __cplusplus
